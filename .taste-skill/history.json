@@ -1,0 +1,30 @@
+{
+  "palettes": [
+    "white-mint-tiles",
+    "cobalt-on-sand"
+  ],
+  "types": [
+    "schibsted",
+    "albert"
+  ],
+  "dealt": [
+    "schibsted",
+    "geist",
+    "urbanist",
+    "albert",
+    "figtree",
+    "fraunces"
+  ],
+  "moments": [
+    {
+      "id": "marquee-row",
+      "at": "2026-12-15T07:07:41.298Z",
+      "seed": "60946e5d"
+    },
+    {
+      "id": "photo-chapters",
+      "at": "2026-12-15T09:21:28.146Z",
+      "seed": "ed75f0b3"
+    }
+  ]
+}
